@@ -1,63 +1,35 @@
 ---
 title: "Use planning history and restore"
-description: "Search planning versions, inspect their entries, open a snapshot, and restore approved work."
+description: "Search planning versions, inspect changes and restore an earlier version."
 icon: "clock-rotate-left"
 ---
 
-Planning history is the audit view for Draft, Submitted, Approved, and Rejected
-versions. Use it to verify what happened before changing current planning.
+Use **Planning history** to inspect earlier planning versions. Your role
+determines which review and restore actions are available.
 
 ## Find a version
 
-Open **Planning history** and use:
+1. Open **Planning history** from the sidebar or select **More** → **History**
+   in Planning.
+2. Use **Search planning history** and the **Company**, **Planning date**,
+   **Client** and **Status** filters to narrow the results.
+3. Select **Clear filters** to broaden the results or **Refresh** to reload them.
+4. Open the version using its **Open planning version** action.
 
-- search by date, route, client, or change summary;
-- the **Client** filter;
-- the **Status** filter;
-- 15, 25, or 50 results per page;
-- **Refresh** to reload the history.
+## Review a version
 
-Select **Clear filters** when the expected version is not visible.
+Use **To review** for pending versions and **History** for earlier versions.
+Check the company, day, version and trip changes. Where comparison is available,
+select two versions from the same planning to compare their entries.
 
-## Read a history row
+## Restore an earlier version
 
-Each version shows the planning day, client, version number and status, trip count,
-route previews, and author or change context. Expand or open the version when you
-need its complete entries rather than relying on the preview.
-
-## Open a historical version
-
-Select the row action to open that version in Planning. Affretio changes the Planning
-view to the chosen snapshot. Reconfirm the version badge before using any action.
-
-## Restore an approved version
-
-Use restore when an earlier accepted snapshot should become the basis for new work.
-
-<Steps>
-  <Step title="Find the approved snapshot">
-    Filter history to **Approved** and locate the correct client and day.
-  </Step>
-  <Step title="Open and compare">
-    Open the version and compare its complete trip list with the current operation.
-  </Step>
-  <Step title="Restore">
-    Open **Actions** and select **Restaurer**.
-  </Step>
-  <Step title="Review the new version">
-    Affretio creates another version based on the snapshot. Check current drivers,
-    trucks, absences, routes, and prices.
-  </Step>
-  <Step title="Submit and approve">
-    Move the restored content through the normal review workflow.
-  </Step>
-</Steps>
-
-<Note>
-  Restore creates a new version. It does not overwrite, delete, or renumber the history.
-</Note>
+1. Open the version you want to restore and check its contents.
+2. Select **Restore this version** when available.
+3. Optionally enter a **Restore summary** and select **Confirm restore**.
+4. Review the restored planning and follow the available review workflow.
 
 <Warning>
-  An earlier approved plan can contain assignments or commercial data that are no
-  longer valid. Restore the structure, then validate it against today's resources.
+  Check current driver availability, vehicles, routes and prices before using
+  restored work. Earlier assignments may no longer be suitable.
 </Warning>

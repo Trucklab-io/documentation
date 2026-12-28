@@ -1,74 +1,50 @@
 ---
 title: "Review and publish planning"
-description: "Submit drafts, review snapshots, approve or reject work, and preserve an auditable version history."
+description: "Submit private drafts, review planning changes and publish the selected daily planning."
 icon: "check-double"
 ---
 
-Planning versions separate editing from the schedule accepted for operations.
-Regular users prepare and submit drafts. Owners and Admins review and publish them.
+Prepare changes in **Planning** and use the review controls available to your
+role. Owners and Admins can review and publish planning. Regular users can
+submit their private drafts for review.
 
-## Submit a draft
+## Submit a private draft
 
-<Steps>
-  <Step title="Open the exact planning">
-    Confirm the client, day, and version badge.
-  </Step>
-  <Step title="Review the draft">
-    Check every assignment, absence, truck status, time, address, load, distance,
-    price, trip status, and unassigned item.
-  </Step>
-  <Step title="Submit">
-    Open **Actions** and select **Soumettre**. The status changes from Draft to Submitted.
-  </Step>
-</Steps>
+1. Confirm the company, planning day and draft version.
+2. Review assignments, stop times, addresses and prices.
+3. Select **Submit for review** when it is available.
 
-<Warning>
-  Submitted means ready for review. It does not mean published or active.
-</Warning>
+Submission makes the draft available for review. Check the published planning
+before assuming drivers have received the changes.
 
-## Approve a version
+## Review and publish
 
-You need Owner or Admin access.
+1. Select **Check and publish**.
+2. Choose the companies and planning versions to review when prompted.
+3. Review added, modified and removed trips for each company. Resolve blockers
+   and check warnings about assignments, schedules or an outdated base.
+4. Confirm publication using the action shown in the review dialog.
+5. Check the result for each company. If publication stops, review the remaining
+   planning before retrying.
 
-1. Open the submitted version from Planning or **Planning history**.
-2. Confirm the client, period, version number, submitter, and change summary.
-3. Review the complete trip snapshot.
-4. Open **Actions** and select **Approuver**.
-5. Confirm that the Approved version is now the active planning.
+Publication covers the selected company's full daily planning. After publishing,
+use **Send to drivers** to review and send driver instructions when available.
 
-Approval publishes the version entries into the active operational planning.
+## Reject a submitted version
 
-## Reject a version
+1. Open the review and select **Reject**.
+2. Enter the required **Reason for rejection**.
+3. Select **Confirm rejection**.
 
-Select **Rejeter** when the submitted snapshot needs correction. The Rejected
-version stays in history. Correct the work in a new or continued Draft, then submit
-that version for another review.
+The rejected version remains in history. Prepare corrected work and submit it
+for another review.
 
-## Review status matrix
+## Handle an outdated draft
 
-| Status | Editable | Published | Who acts next |
-| --- | :---: | :---: | --- |
-| **Draft** | Yes | No | Author finishes and submits. |
-| **Submitted** | No normal editing | No | Owner or Admin approves or rejects. |
-| **Approved** | Snapshot retained | Yes | Operations uses it; reviewer may restore later. |
-| **Rejected** | Snapshot retained | No | Author prepares corrected work. |
-
-## Reviewer checklist
-
-- Correct client, date, and version.
-- No accidental duplicate or missing trip.
-- Every assignment is feasible.
-- Driver absence and truck status are respected.
-- Times, overnight arrivals, and routes are credible.
-- Manual prices and unusual statuses are intentional.
-- Exported view matches the expected operating schedule.
-
-## Direct administrative changes
-
-Owners and Admins may have actions that update planning directly. Affretio keeps
-version history aligned, but you should still verify the active version after any
-administrative change.
+If the draft can no longer be published, use **Restart from the published schedule**
+when offered. Confirm **Submit and restart** to retain a read-only copy in
+history and open the published schedule. Re-enter the changes you want to keep.
 
 <Card title="Planning history and restore" icon="clock-rotate-left" href="/guides/planning/history-and-restore">
-  Search versions, open a snapshot, and restore approved work safely.
+  Search versions and inspect earlier planning.
 </Card>

@@ -1,74 +1,34 @@
 ---
 title: "Operations overview"
-description: "Turn approved transport work into monitored, shareable, subcontracted, and billable operations."
+description: "Find missions, incidents, electronic consignment notes, and carrier charters."
 icon: "route"
 ---
 
-**Operations** brings post-planning workflows together. It is available to Owners
-and Admins and uses approved transport data from the active workspace.
+Open **Opérations** as a workspace owner or administrator to review published
+transport work. The available sections bring together missions, fleet positions,
+incidents, eCMR records, and subcontracting.
 
-## Access requirements
+## Find the right view
 
-| Role | Operations access |
-| --- | :---: |
-| Owner | Yes |
-| Admin | Yes |
-| Regular | No |
-
-Regular users who open the route see an access-denied view because financial and
-subcontracting workflows are restricted to administrators.
-
-## Operations sections
-
-| Tab | Use it to |
+| View | Use it to |
 | --- | --- |
-| **Pré-facturation** | Check readiness, proof, price, and invoice progression. |
-| **Alertes** | Acknowledge late, blocked, unconfirmed, or missing-proof work. |
-| **Affrètement** | Assign a transport to a carrier and follow the response. |
-| **Transporteurs** | Maintain the carrier partner directory. |
-| **Suivi client** | Create and revoke time-limited customer tracking access. |
-| **Routes & ETA** | Review planned distance, timing, delay, and estimated arrival. |
+| **Missions à traiter** | Review blocked missions, incidents requiring action, and deliveries to confirm. |
+| **Carte flotte** | Review active missions and received GPS positions when available. |
+| **Incidents** | Review incident records and their follow-up. |
+| **eCMR** | Prepare electronic consignment notes and follow signatures. |
+| **Affrètement** | Create a charter and follow the carrier response. |
 
-The **À jour** indicator means the live Operations view is connected. **Reconnexion**
-means Affretio is attempting to restore updates. Use the refresh action when you
-need to reload all sections explicitly.
+From **Missions à traiter**, use **Journal des alertes** to review detected signals
+and **Liens de suivi client** to manage tracking links. Reading an alert does not
+resolve its underlying mission.
 
-## Recommended operating sequence
+## Continue to billing
 
-<Steps>
-  <Step title="Approve planning">
-    Publish a reviewed version so its trips become active operations.
-  </Step>
-  <Step title="Follow execution">
-    Use Planning and **Alertes** to resolve late starts, delays, blocks, and missing proof.
-  </Step>
-  <Step title="Share or subcontract when required">
-    Create a customer tracking link or an affrètement for the selected transport.
-  </Step>
-  <Step title="Complete delivery evidence">
-    Confirm the transport is delivered and a signed proof is available when required.
-  </Step>
-  <Step title="Prepare invoicing">
-    Resolve readiness blockers, approve the pre-invoice, export, then record invoicing.
-  </Step>
-</Steps>
-
-## Period filters
-
-Pre-invoicing and Routes & ETA offer **30 jours**, **90 jours**, and **Cette année**
-presets plus required **Du** and **Au** dates. The selected inclusive period cannot
-exceed 366 days.
+Confirm delivery only after the transport has actually been completed. Open
+**Facturation → Transports sans facture** to review prices and billing readiness.
+See [Prepare invoices](/guides/operations/invoicing) for the next steps.
 
 <Warning>
-  Operations includes financial data and one-time secret links. Confirm the client,
-  transport, price, recipient, and selected workspace before sharing or advancing work.
+  Check the active workspace and intended recipient before sharing a tracking or
+  charter link. These links provide access to the selected record.
 </Warning>
-
-<CardGroup cols={2}>
-  <Card title="Pre-invoicing" icon="file-invoice-dollar" href="/guides/operations/pre-invoicing">
-    Resolve blockers and move completed work through billing.
-  </Card>
-  <Card title="Operational alerts" icon="bell" href="/guides/operations/alerts">
-    Triage exceptions that need dispatcher attention.
-  </Card>
-</CardGroup>

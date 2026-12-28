@@ -12,16 +12,16 @@ recreating operational data until you understand its references.
 1. Confirm the exact email address used for workspace access.
 2. Check Caps Lock and enter the password again.
 3. Select **Forgot password?** and complete the reset flow.
-4. Ask an Owner to confirm your record under **Settings → Users → Access list**.
+4. Ask an Owner to confirm your record under **Settings → Users → Members**.
 5. Ask the Owner to confirm that your access is **Active**.
 
-Do not select **Create workspace** as a sign-in recovery step.
+For a new invitation, ask the person who invited you to check **Settings → Users → Invitations**.
 
 ## An action or page is hidden
 
 Check your role first. Common examples:
 
-- only an Owner can edit the company profile or manage workspace users;
+- an Owner can change member roles and edit company profiles;
 - only Owners and Admins can approve or reject planning;
 - **Operations** is available only to Owners and Admins;
 - an action can be unavailable for the current version or invoice status.
@@ -30,7 +30,7 @@ Sign out and back in after a confirmed role change.
 
 ## Counts or lists look outdated
 
-- Select **Refresh** on Home, Dashboard, History, or Operations when available.
+- Select **Refresh** on Home, History, or Operations when available.
 - Clear search and filters.
 - Check the selected page and pagination size.
 - Confirm that you are in the intended workspace.
@@ -38,14 +38,14 @@ Sign out and back in after a confirmed role change.
 
 ## I cannot create a truck
 
-An Owner must complete **Settings → Company → Own company profile**. Confirm the
+Ask an Owner to add the company under **Settings → Companies**. Confirm the
 operating company, registration, and truck type in **Basics**.
 
 ## A driver cannot be assigned
 
 Open Drivers and review current and future absences. Also confirm the driver belongs
 to the operating organization and the associated truck is not in Maintenance.
-Choose another driver or use **Assigner plus tard** when the absence is correct.
+Choose another driver or use **Assign later** when the absence is correct.
 
 ## A trip form will not save
 
@@ -60,26 +60,22 @@ Confirm:
 
 ## I cannot submit, approve, reject, or restore
 
-| Action | Required state | Required role |
-| --- | --- | --- |
-| **Soumettre** | Draft | User who can work with planning |
-| **Approuver** | Submitted | Owner or Admin |
-| **Rejeter** | Submitted | Owner or Admin |
-| **Restaurer** | Appropriate approved snapshot | Owner or Admin |
+Check the company, day, and version in **Planning history**. Regular users can
+submit a private draft. An Owner or Admin can review the changes and publish them.
+See [review and publication](/guides/planning/review-and-publish) or
+[restore an earlier version](/guides/planning/history-and-restore).
 
-Reconfirm the client, date, and version badge. Use Planning history to open the exact snapshot.
+## Drivers cannot see the latest instructions
 
-## My planning changes are not active
-
-Draft and Submitted versions are not published. An Owner or Admin must approve the
-version. Use Planning history to confirm the newest status and version number.
+Check that the right version was published. Then use **Send to drivers** when
+available to review and send the instructions.
 
 ## A recurring trip did not appear
 
 1. Confirm the template is **Active**.
 2. Confirm the Planning client matches the template.
 3. Check frequency, allowed weekdays or monthly day, and date boundaries.
-4. Open Planning for a matching date to trigger generation.
+4. Open Planning for a matching date and company.
 5. Clear filters and search before creating a duplicate.
 
 ## A client, driver, truck, or carrier cannot be deleted
@@ -94,11 +90,11 @@ Confirm you are an Owner or Admin. If the page is visible but data does not upda
 check the live indicator and use refresh. Approved planning must exist before trips
 can appear in post-planning operations.
 
-## A pre-invoice is blocked
+## A transport is not ready to invoice
 
-Open the dossier and read the blocker. Confirm the transport is delivered, a price
-exists, required proof is signed, and blocking incidents are resolved. See
-[Billing readiness](/concepts/billing-readiness).
+Open **Facturation → Transports sans facture** and select **Ouvrir le dossier**.
+Check publication, delivery, price, and blocking incidents. A missing CMR marked
+**non bloquant** does not prevent invoicing. See [billing readiness](/concepts/billing-readiness).
 
 ## A tracking link does not work
 
@@ -111,8 +107,8 @@ Never paste the secret URL into a public issue.
 
 ## A route has no ETA
 
-The planned trip needs a date, departure time, and duration. Correct the Planning
-record and confirm any latest delay. Routes & ETA is planning-based, not GPS-based.
+Open **Opérations → Carte flotte**. Check the planned times, reported delays,
+and the timestamp of the last GPS position. See [fleet positions and ETAs](/guides/operations/routes-and-eta).
 
 ## Report a documentation problem
 

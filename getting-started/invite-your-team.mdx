@@ -1,71 +1,40 @@
 ---
 title: "Invite your team"
-description: "Create workspace access and assign an appropriate role to each team member."
+description: "Invite workspace members and manage their access."
 icon: "user-plus"
 ---
 
-Owners can create user access from Settings and choose whether each person
-works as an Admin or Regular user.
+Owners can invite Admins and Regular users. Admins can invite Regular users. Confirm the person's email and role before sending an invitation.
 
-## Before you begin
-
-- You must have the **Owner** role.
-- Confirm the person's email address and required role.
-- Prepare an initial password of at least eight characters.
-
-<Warning>
-  The current access form creates credentials directly. Share an initial password
-  through a secure channel and ask the user to replace it using the password-reset flow.
-</Warning>
+## Send an invitation
 
 <Steps>
   <Step title="Open workspace access">
-    Open **Settings**, select **Users**, and find **Access list**.
+    Open **Settings → Users** and select **Invite user**.
   </Step>
-  <Step title="Enter the user details">
-    In **Invite user**, enter the email address, first name, last name, and initial password.
+  <Step title="Enter the details">
+    Enter the **Email**, **First name**, and **Last name**. Select the appropriate **Role**.
   </Step>
-  <Step title="Choose a role">
-    Choose **Admin** for someone who manages workspace data and reviews planning.
-
-    Choose **Regular** for someone who works with operational information and draft planning.
+  <Step title="Send the invitation">
+    Select **Send invitation**. Check **Invitations** for the invitation status. The recipient uses the secure link to choose their own password.
   </Step>
-  <Step title="Create access">
-    Select **Send invitation**. This creates the user's access with the temporary
-    password you entered. Confirm that the user appears in **Access list**.
-  </Step>
-  <Step title="Verify the first sign-in">
-    Ask the user to sign in and confirm they can see the expected workspace and pages.
+  <Step title="Verify access">
+    After the recipient activates access, check **Members** and ask them to sign in to [Affretio](https://app.affretio.com).
   </Step>
 </Steps>
 
-## Choose the least access required
+## Choose a role
 
 | Role | Use it for |
 | --- | --- |
-| **Owner** | Workspace ownership, user management, all settings, and planning review. |
-| **Admin** | Workspace data, operational settings, and planning review. |
-| **Regular** | Assigned operational information and draft planning work. |
+| **Owner** | Company settings, user access and roles, and planning review. |
+| **Admin** | Planning review and inviting Regular users. |
+| **Regular** | Operational work and submitting planning changes for approval. |
 
-See [Roles and permissions](/concepts/roles-and-permissions) for the full comparison.
+See [Roles and permissions](/concepts/roles-and-permissions) for details.
 
-## Remove access
+## Manage invitations and members
 
-An Owner can remove a user from **Access list**. Confirm the correct email before
-deleting access because the operation affects that user's workspace session.
+Open **Settings → Users → Invitations** to review invitation status. Use **Resend** or revoke an invitation when appropriate. Secure invitation links expire.
 
-<Note>
-  If an existing user cannot sign in, try password reset before deleting and
-recreating the user.
-</Note>
-
-## Update several users
-
-Owners can select multiple rows in **Access list** and use the bulk toolbar to:
-
-- change the selected users to **Admin** or **Regular**;
-- change access to **Active** or **Inactive**;
-- delete the selected user access records.
-
-Review the selection count before applying a bulk action. You cannot use the user
-form to create another Owner.
+Owners can manage member roles and active status from **Members**. Select the intended rows and review the selection before applying a bulk change. Owners can also delete access. Keep at least one active Owner.

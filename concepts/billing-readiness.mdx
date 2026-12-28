@@ -1,55 +1,41 @@
 ---
 title: "Billing readiness"
-description: "Understand how delivery state, price, proof, and incidents determine whether a transport can be invoiced."
+description: "Understand the prerequisites for issuing an invoice for a transport."
 icon: "file-circle-check"
 ---
 
-Billing readiness is Affretio's completeness check for a transport dossier. A
-record can advance in pre-invoicing only when every required operational and
-commercial condition is satisfied.
+Billing readiness shows whether a transport meets the conditions for invoicing.
+Review it in **Facturation → Transports sans facture**.
 
-## Readiness conditions
+## Read the status
 
-```text
-Delivered transport
-       +
-Effective price
-       +
-Required delivery proof
-       +
-No unresolved blocking incident
-       =
-Ready for pre-invoicing
-```
+| Status | Meaning |
+| --- | --- |
+| **Prêt à émettre** | The transport meets the billing readiness conditions. |
+| **Brouillon possible** | You can prepare a draft, but some conditions remain open. |
+| **Prix requis** | A price is needed before the transport can be selected for a draft. |
 
-## Effective price
+## Check the prerequisites
 
-Affretio can use the applicable effective price for the transport. Depending on
-the record, this may come from an explicit manual price or configured valuation.
-Distance and tariff-grid scope must be complete when automatic valuation is expected.
+- The planning must be published.
+- The transport must be delivered.
+- An effective price must be available.
+- No blocking incident may remain unresolved.
 
-## Delivery proof
+A missing CMR appears as **CMR absente · non bloquant**. Review the document
+separately according to your operational requirements.
 
-When proof is required, the dossier stays incomplete until the receipt exists.
-The receipt may contain the recipient's identity, capacity, signature outcome,
-time, and reservations.
+## Drafts and issued invoices
 
-## Blocking incidents
-
-Acknowledging an alert does not automatically resolve the operational issue behind
-it. Update the real transport or incident state before expecting readiness to change.
-
-## Readiness is not invoice status
-
-Readiness answers whether the dossier is complete. Invoice status answers where it
-is in the financial workflow: **À préparer**, **Approuvé**, **Exporté**, or **Facturé**.
-A ready dossier may still be Pending until an administrator reviews it.
+Preparing a draft does not issue an invoice. Review the associated transports,
+amounts, customer and issuer details before issuing. An issued invoice receives
+a legal number and is locked against editing.
 
 <Warning>
-  Never change operational truth only to obtain a ready badge. Correct the missing
-  source information or resolve the real issue.
+  Correct the source information or resolve the real issue before issuing.
+  A readiness badge does not replace your review of the invoice.
 </Warning>
 
-<Card title="Prepare pre-invoices" icon="file-invoice-dollar" href="/guides/operations/pre-invoicing">
-  Apply readiness checks in the Operations queue.
+<Card title="Prepare invoices" icon="file-invoice-dollar" href="/guides/operations/invoicing">
+  Create a draft, issue the invoice, and review its files and payments.
 </Card>
