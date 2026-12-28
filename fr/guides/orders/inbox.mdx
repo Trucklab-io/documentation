@@ -1,0 +1,42 @@
+---
+title: "Vérifier les ordres reçus"
+description: "Comparer les sources email et PDF, vérifier les doublons et créer un brouillon."
+icon: "inbox"
+---
+
+Ouvrez **Planning → Commandes → Boîte de réception** pour les emails reçus ou
+**Imports PDF** pour les fichiers importés. Sélectionnez la société destinataire
+si vous travaillez sur plusieurs sociétés.
+
+## Recevoir un ordre
+
+Transférez l’ordre à l’adresse de réception de la société. Si aucune adresse
+n’est configurée, demandez à un administrateur de la créer. Il peut personnaliser
+l’adresse dans **Configuration**. Pour un fichier local, ouvrez **Imports PDF**,
+sélectionnez **Importer un PDF**, puis choisissez un seul PDF.
+
+L’extraction peut prendre du temps. Ouvrez le document lorsqu’il est prêt.
+Si plusieurs PDF sont joints, choisissez la source voulue. Après avoir corrigé
+le problème indiqué, utilisez **Relancer l’extraction** si nécessaire.
+
+<Frame caption="Comparez le document au centre et les champs à droite avant de créer le brouillon.">
+  <img src="/images/orders/inbox-fr.png" alt="Boîte de réception avec un exemple d’ordre en PDF et les étapes extraites à Lyon et Paris." />
+</Frame>
+
+## Vérifier et convertir
+
+1. Sélectionnez **Vérifier et créer un brouillon**. Comparez l’email ou le PDF aux informations extraites.
+2. Vérifiez le client, la date, les étapes, les adresses, la marchandise, le poids et les horaires. Résolvez les correspondances incertaines et complétez les champs requis. Créez un client uniquement si aucune fiche existante ne correspond.
+3. Vérifiez la base du prix et la devise. Saisissez le total HT en euros ou confirmez le total proposé si cette option est disponible. Les prix unitaires ne sont pas convertis automatiquement.
+4. Sélectionnez **Créer le brouillon** ou **Plus de détails et affectation** pour vérifier les champs complémentaires et les ressources.
+5. Après conversion, sélectionnez **Ouvrir le planning** pour examiner le brouillon. Publiez-le selon le processus de validation du planning.
+
+## Vérifier les doublons
+
+Si **Document ou commande déjà reçu** apparaît, ouvrez le transport ou l’import
+correspondant. Confirmez la création uniquement s’il s’agit d’un transport
+distinct. Si la vérification échoue, relancez-la avant de créer le brouillon.
+
+Utilisez **Ignorer** pour un message qui ne doit pas devenir un trajet. Une
+extraction en échec peut nécessiter un autre PDF ou l’aide d’un administrateur
+pour vérifier les droits de réception.

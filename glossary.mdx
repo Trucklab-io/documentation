@@ -1,119 +1,36 @@
 ---
 title: "Glossary"
-description: "Definitions for the core Affretio terms used throughout the documentation."
-icon: "book-a"
+description: "Key terms for transport planning, dispatch, automation and billing."
+icon: "book-open"
 ---
+## Workspace and team
 
-## A
+**Workspace** — The environment you sign into. It can contain several companies. The company selector controls which records you see.
 
-**Account**  
-The workspace you access when you sign in.
+**Owner, Admin and Regular** — The three [workspace roles](/concepts/roles-and-permissions). Roles determine who can manage access, review planning or run operations.
 
-**Active planning**  
-The published planning currently accepted for operations.
+**Client** — The organization you transport goods for. A **carrier** provides transport services. **Chartering** means entrusting a transport to a carrier.
 
-**Affrètement**
-A subcontracting record that offers one approved transport to a carrier partner.
+## Planning and dispatch
 
-**Alert**
-An Operations record for a late, blocked, unacknowledged, or incomplete transport.
+**Order** — A customer request. A **trip** describes the route, stops and assignments used to carry it out. A **recurring trip** is a template for repeated journeys.
 
-**Admin**  
-A workspace role that manages operational data and can review planning versions.
+**Crew** — The drivers, powered vehicle and optional trailer assigned to a trip. A driver absence can prevent an assignment.
 
-**Affretio**  
-Trucklab's dispatch workspace for clients, drivers, trucks, and planning.
+**Shared planning** — Saved changes are visible to the office. [Send to drivers](/guides/planning/manage-trips#send-instructions) controls which changes reach the driver app.
 
-**Approved**  
-A planning-version status showing that an Owner or Admin accepted and published the version.
+**Planning version** — A snapshot of a company’s schedule for one day. A private **draft** can be **submitted** for review, then **approved** or **rejected**. Approval publishes the version.
 
-## C
+**Planning history** — Earlier versions and decisions. **Restore** lets you return to earlier work. Check availability again before using restored assignments.
 
-**Carrier**
-A partner transport company that can receive an affrètement offer.
+## Operations and billing
 
-**Client**  
-An organization that the transport company plans trips for.
+**Trigger, condition and action** — The event that starts an [automation](/guides/workspace/automations), the test that chooses its path and the task it performs.
 
-## D
+**ETA** — Estimated time of arrival. Check the timestamp of the last GPS position separately. A **tracking link** gives a client temporary access to selected trip information.
 
-**Draft**  
-An editable planning version that has not been published.
+**eCMR** — Electronic consignment note. A **delivery receipt** records the delivery outcome. An **alert** highlights an issue that needs attention.
 
-**Driver**  
-A person available for operational assignment to trips and trucks.
+**Tariff grid** — Pricing rules used to suggest a price. The **effective price** is the amount considered for [billing readiness](/concepts/billing-readiness).
 
-**Driver absence**  
-A date range during which a driver is unavailable for assignment.
-
-**Delivery receipt**
-Operational proof containing the delivery outcome and, when required, recipient details.
-
-**Effective price**
-The price used by Affretio for billing readiness, based on the transport's available valuation data.
-
-**ETA**
-Estimated time of arrival calculated from planning time, duration, and unresolved delay. It is not GPS tracking.
-
-## O
-
-**Operations**
-The area where Owners and Admins monitor missions, fleet positions, incidents, eCMRs, and charters.
-
-**Owner**  
-The highest workspace role. Owners manage users, settings, operational data, and planning review.
-
-## P
-
-**Published planning**
-The active version of a company’s schedule for a given day. Sending instructions to drivers is a separate step.
-
-**Planning**  
-Trips and assignments for the selected companies and dates.
-
-**Planning history**  
-The searchable record of Draft, Submitted, Approved, and Rejected planning versions.
-
-**Planning version**  
-A numbered snapshot of planning entries used for editing, review, publication, and restore.
-
-## R
-
-**Recurring trip**  
-A daily, weekly, or monthly template that generates trips when a matching planning is opened.
-
-**Regular user**  
-An operational role that works with assigned data and draft planning but does not approve planning.
-
-**Rejected**  
-A submitted planning version that a reviewer did not accept.
-
-**Restore**  
-The action that creates a new version based on an earlier approved snapshot without rewriting history.
-
-## S
-
-**Submitted**  
-A planning-version status indicating the draft is waiting for Owner or Admin review.
-
-## T
-
-**Tariff grid**
-A set of client-, truck-, and distance-scoped pricing bands used for trip valuation.
-
-**Tracking share**
-A time-limited, revocable secret link that exposes selected transport progress to a client.
-
-**Trip**  
-A planned movement between departure and arrival addresses, optionally assigned to a driver and truck.
-
-**Truck**  
-A fleet vehicle identified by registration and truck type, with an operational status and optional driver.
-
-**Trucklab**  
-The company behind Affretio.
-
-## W
-
-**Workspace**  
-The customer environment containing company settings, users, operational resources, and planning.
+**Credit note** — A document correcting all or part of an issued invoice.

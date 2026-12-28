@@ -1,0 +1,36 @@
+---
+title: "Build and test an automation"
+description: "Create a dispatch follow-up for a reported delay, test both branches and activate the right version."
+icon: "bolt"
+---
+
+Owners and Admins can open **Settings → Automations**. In this example, a delay of at least 30 minutes for a selected client creates a follow-up for dispatch. The team can then decide whether to contact the client.
+
+## Build the first rule
+
+1. Select **New automation**. Name it “Delay follow-up” and use **Choose companies** to select the carrier companies it should cover.
+2. Select **Add a trigger → Delay reported or revised**.
+3. Select **+** after the trigger and choose **Create a follow-up**. Set **Follow-up type** to **Dispatch**.
+
+<Frame caption="The trigger and action are connected. Add the condition before activating this draft.">
+  <img src="/images/workspace/automation-en.png" alt="Delay trigger connected to a follow-up with Dispatch selected in the action panel." />
+</Frame>
+
+4. Select the connection between the two blocks and insert **If**. Choose **Selected clients**, pick the client, and set **Minimum delay** to 30 minutes.
+5. Check that **Yes** leads to the follow-up. Leave **No** without an action if smaller delays should be ignored. Select **Save draft**.
+
+## Test both outcomes
+
+Open **Test** and expand **Test a sample delay**. Select a company and the client from your rule, then enter a 45-minute delay. Select **Simulate → Show execution path**. Check that the follow-up appears on the matching path.
+
+Return to the draft and repeat with 15 minutes. The follow-up should no longer run. You can also use **Simulate on past events** to see how often the rule would apply. Simulations do not create follow-ups or send messages.
+
+## Activate and monitor
+
+1. Return to the draft, save any edits and select **Review and activate**.
+2. Check the companies, actions and any message recipients. Resolve validation issues and confirm **Activate version** with the displayed number.
+3. Open **Executions** to inspect actual events. If a follow-up is missing, compare the company, client and reported delay with the active version.
+
+Open **Operations → Missions to handle → Internal tasks**. Check the trip, take the required action and mark the task as done.
+
+Use **Pause automation** to stop future runs. To revise an earlier rule, open **Versions** and use the relevant version as a draft. Test and activate the new draft when ready. Saving edits alone leaves the active version unchanged.

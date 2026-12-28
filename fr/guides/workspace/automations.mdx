@@ -1,0 +1,36 @@
+---
+title: "Créer et tester une automatisation"
+description: "Déclenchez un suivi pour l’exploitation à partir de 30 minutes de retard chez un client donné."
+icon: "bolt"
+---
+
+Les propriétaires et les administrateurs ont accès à **Paramètres → Automatisations**. Dans cet exemple, l’exploitation reçoit un suivi lorsqu’un retard d’au moins 30 minutes est signalé pour un client donné. L’équipe décide ensuite si elle doit prévenir le client.
+
+## Construire la règle
+
+1. Cliquez sur **Nouvelle automatisation** et nommez-la « Suivi des retards ». Dans **Choisir les sociétés**, sélectionnez les sociétés de transport concernées.
+2. Cliquez sur **Ajouter un déclencheur → Retard signalé ou révisé**.
+3. Cliquez sur le **+** à droite du déclencheur, puis sur **Créer un suivi**. Dans **Type de suivi**, choisissez **Exploitation**.
+
+<Frame caption="Le déclencheur est relié au suivi. Il reste à préciser dans quels cas créer ce suivi.">
+  <img src="/images/workspace/automation-fr.png" alt="Déclencheur de retard relié à un suivi de type Exploitation dans l’éditeur." />
+</Frame>
+
+4. Cliquez sur la liaison entre les deux blocs et insérez **Si**. Choisissez **Clients sélectionnés**, ajoutez le client et réglez **Retard minimum** sur 30 minutes.
+5. Vérifiez que la branche **Oui** mène au suivi. Laissez **Non** sans action pour ignorer les retards inférieurs au seuil. Cliquez sur **Enregistrer le brouillon**.
+
+## Tester les deux cas
+
+Dans **Tester**, dépliez **Tester un retard fictif**. Sélectionnez une société et le client de la règle, puis saisissez 45 minutes de retard. Cliquez sur **Simuler → Afficher le parcours**. Le parcours doit passer par le suivi.
+
+Cliquez sur **Revenir au brouillon** et recommencez avec 15 minutes. Cette fois, le parcours ne doit pas passer par le suivi. Utilisez aussi **Simuler sur l’historique** pour estimer la fréquence de déclenchement. La simulation ne crée aucun suivi et n’envoie aucun message.
+
+## Activer et contrôler
+
+1. Revenez au brouillon, enregistrez vos modifications et cliquez sur **Vérifier et activer**.
+2. Contrôlez les sociétés, les actions et les éventuels destinataires. Corrigez les erreurs signalées, puis confirmez **Activer la version** en vérifiant le numéro affiché.
+3. Ouvrez **Exécutions** pour suivre les événements réels. Si un suivi manque, comparez la société, le client et le retard signalé aux critères de la version active.
+
+Dans **Opérations → Missions à traiter → Tâches internes**, ouvrez le trajet, intervenez puis marquez la tâche comme terminée.
+
+Pour interrompre les prochaines exécutions, cliquez sur **Mettre en pause**. Dans **Versions**, vous pouvez reprendre une ancienne version en brouillon. Testez et activez le nouveau brouillon quand il est prêt. L’enregistrement seul laisse la version active en place.

@@ -1,0 +1,40 @@
+---
+title: "Review incoming orders"
+description: "Review email and PDF sources, check duplicates, and create a planning draft."
+icon: "inbox"
+---
+
+Open **Planning → Orders → Inbox** for received email or **PDF imports** for
+uploaded documents. Select the receiving company when working across companies.
+
+## Receive an order
+
+Use the company’s receiving address to forward a transport order. If no address
+is configured, ask a workspace administrator to create one. Administrators can
+use **Configuration** to customize the address. For a local file, open
+**PDF imports**, select **Import PDF**, and choose one PDF.
+
+Extraction may take time. Select the document when it is ready. For a message
+with several PDFs, choose the intended source. Use **Retry extraction** if
+processing failed after resolving the indicated problem.
+
+<Frame caption="Compare the original document in the center with the fields on the right before creating the draft.">
+  <img src="/images/orders/inbox-en.png" alt="Inbox showing a sample transport order PDF and the extracted Lyon and Paris stops." />
+</Frame>
+
+## Review and convert
+
+1. Select **Review and create draft**. Compare the source email or PDF with the extracted information.
+2. Verify the customer, date, stops, addresses, goods, weight, and times. Resolve uncertain matches and complete required fields. Create a customer only if no existing record matches.
+3. Check the price basis and currency. Enter the total before tax in euros or explicitly confirm the suggested total when offered. Unit prices are not automatically converted.
+4. Select **Create draft**, or **More details and assignment** to review additional fields and resources first.
+5. After conversion, select **Open planning** to review the draft. Publication follows the planning review process.
+
+## Check duplicates
+
+If **Document or order already received** appears, open the matching transport or
+import. Create a separate draft only when you can confirm it is a distinct
+transport. If duplicate checking fails, retry before creating the draft.
+
+Use **Ignore** for a message that should not become a trip. A failed extraction
+may require a different PDF or administrator help with receiving permissions.
