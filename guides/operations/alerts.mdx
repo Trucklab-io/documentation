@@ -1,46 +1,33 @@
 ---
-title: "Triage operational alerts"
-description: "Review, acknowledge, and investigate alerts for late, blocked, unconfirmed, or incomplete transports."
+title: "Review operational alerts"
+description: "Review the alert journal and handle the underlying mission."
 icon: "bell"
 ---
 
-Open **Operations → Alertes** to find missions requiring dispatcher attention.
-Affretio monitors approved transport execution and delivery evidence.
+As an owner or administrator, open **Opérations → Missions à traiter → Journal des alertes**
+to review detected signals. Use the mission queue to act on the transport itself.
 
-## Alert types
+## Review the journal
+
+1. Select **Non lues** to see unread alerts or **Historique** to review previously read or resolved alerts.
+2. Filter by type, client, detection period, urgency, or age as needed.
+3. Expand a route or alert to inspect its details and detection time.
+4. Select **Marquer comme lu** when you have reviewed the alert. For multiple alerts, select the rows and choose **Marquer comme lues**.
 
 | Alert | Meaning |
 | --- | --- |
-| **Arrivée dépassée** | The expected arrival has passed. |
-| **Transport bloqué** | Execution reports a blocking issue. |
-| **Preuve manquante** | Required delivery proof is not available. |
-| **Départ en retard** | The planned departure has passed without expected progress. |
-| **Mission non acquittée** | The mission has not been acknowledged as expected. |
+| **Transport bloqué** | A blocking issue affects the transport. |
+| **Preuve manquante** | Delivery proof is missing. |
+| **Départ en retard** | The planned departure is late. |
+| **Mission non acquittée** | The mission has not been acknowledged. |
 
-## Work the queue
+## Handle the mission
 
-1. Keep **À traiter** selected to see unread alerts.
-2. Read the alert type, route, client, detection time, and due time.
-3. Open the associated Planning or operational context when more detail is required.
-4. Coordinate the corrective action outside the alert record as appropriate.
-5. Select **Accuser réception** when a responsible person has taken ownership.
-
-Acknowledgement changes the alert to **Prise en compte**. It does not resolve the
-underlying delay, blocked transport, or missing proof by itself.
-
-## Use alert history
-
-Select **Historique** to review both active and acknowledged alerts. History helps
-you distinguish a repeated operational problem from a newly detected one.
-
-## Suggested response by alert
-
-- For late departure or arrival, verify the planned time, latest delay, and ETA.
-- For a blocked transport, identify the blocker and record the operational resolution.
-- For missing proof, confirm actual delivery and obtain the expected receipt.
-- For an unacknowledged mission, confirm the intended driver or carrier received it.
+Return to **Missions à traiter** and select **Traiter** on the relevant mission.
+Depending on the issue, review the open incident, report a delay, or confirm an
+actual delivery. Use **Marquer comme résolu** only after resolving the issue.
 
 <Warning>
-  Acknowledgement is an ownership signal, not a completion signal. Keep the related
-  trip and billing dossier accurate until the real-world issue is resolved.
+  Marking an alert as read removes it from the unread queue. The underlying mission
+  remains open until its operational issue is resolved.
 </Warning>

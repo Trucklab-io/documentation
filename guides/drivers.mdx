@@ -11,7 +11,7 @@ identity, contact, preferred truck type, availability, and mobile-access control
 
 <Steps>
   <Step title="Open Drivers">
-    Select **Drivers** in the sidebar or use **Open details** on Home.
+    On **Home**, select **View drivers**.
   </Step>
   <Step title="Start a driver record">
     Select **New driver**.
@@ -60,18 +60,21 @@ when the driver returns earlier than expected.
 ## How absences affect planning
 
 Affretio prevents a conflicting driver assignment when the trip date overlaps a
-recorded absence. You can choose another driver or use **Assigner plus tard**.
+recorded absence. You can choose another driver or use **Assign later**.
 Correct the absence only when its dates are wrong.
 
 ## Create driver mobile access
 
-Open the driver's actions and choose the mobile-access option. Affretio displays a
-driver-specific link.
+Open the driver's mobile invitation. The link works once and expires at the
+time shown. Check the driver’s identity before sharing it.
 
-- Treat the link as access information.
-- Copy it only for the intended driver.
-- Use a secure channel.
-- Revoke driver mobile sessions when a device or link is no longer trusted.
+1. Enter **Driver’s email address** and select **Send invitation by email**.
+2. Select **Check delivery status**. A queued message is still waiting to be
+   sent. Acceptance by the email provider does not confirm the driver opened it.
+3. If delivery fails, use **Copy link** to share a still-valid link privately.
+   Generate a new invitation if the previous one expired or was used.
+
+Use **Disconnect device** if the driver loses access to the device.
 
 ## Edit, delete, and bulk update
 

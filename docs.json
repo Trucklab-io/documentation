@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Trucklab Documentation",
+  "name": "Affretio",
   "colors": {
-    "primary": "#D6A514",
-    "light": "#F2C94C",
-    "dark": "#9E7610"
+    "primary": "#09141F",
+    "light": "#F9C52B",
+    "dark": "#09141F"
   },
   "favicon": "/favicon.svg",
   "navigation": {
@@ -56,6 +56,7 @@
         "pages": [
           "guides/operations/overview",
           "guides/operations/pre-invoicing",
+          "guides/operations/invoicing",
           "guides/operations/alerts",
           "guides/operations/carriers-and-charters",
           "guides/operations/client-tracking",
@@ -63,7 +64,7 @@
         ]
       },
       {
-        "group": "Understand Trucklab",
+        "group": "Understand Affretio",
         "icon": "book-open",
         "pages": [
           "concepts/roles-and-permissions",
@@ -79,16 +80,7 @@
           "troubleshooting/common-issues"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation repository",
-          "href": "https://github.com/Trucklab-io/documentation",
-          "icon": "github"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
@@ -97,14 +89,14 @@
   "navbar": {
     "links": [
       {
-        "label": "Docs feedback",
-        "href": "https://github.com/Trucklab-io/documentation/issues/new"
+        "label": "Affretio",
+        "href": "https://affretio.com"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Open Affretio",
-      "href": "https://staging.51.210.14.34.sslip.io"
+      "href": "https://app.affretio.com"
     }
   },
   "contextual": {
@@ -120,9 +112,10 @@
       "github": "https://github.com/Trucklab-io"
     }
   },
-  "seo": {
-    "metatags": {
-      "canonical": "https://trucklab.mintlify.io"
+  "background": {
+    "color": {
+      "light": "#F4F5F4",
+      "dark": "#101F2D"
     }
   }
 }

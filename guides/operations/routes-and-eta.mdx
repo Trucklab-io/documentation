@@ -1,50 +1,37 @@
 ---
-title: "Review routes and ETA"
-description: "Filter approved transports by period and interpret planned route, distance, delay, and arrival estimates."
+title: "Review fleet positions and ETAs"
+description: "Interpret received GPS positions and arrival estimates for active missions."
 icon: "map-location-dot"
 ---
 
-Open **Operations → Routes & ETA** to compare planned route information across a
-date range. This view is designed for operational review, not live GPS tracking.
+As a workspace owner or administrator, open **Opérations → Carte flotte** to
+review active missions and the positions received from drivers.
 
-## Choose a period
+## Inspect a mission
 
-1. Select **30 jours**, **90 jours**, **Cette année**, or enter **Du** and **Au**.
-2. Confirm the end date is not before the start date.
-3. Keep the inclusive range within 366 days.
-4. Select **Appliquer**.
+1. Filter by **Client** or **Trajet** to find the mission.
+2. Select a mission on the map or in **Missions**.
+3. Review its assigned team, **ETA**, and the time of the last received position.
+4. Open **Positions GPS reçues** when a trace is available.
 
-## Interpret the result
+## Interpret signal age
 
-The route list can combine:
+A **Signal récent** indicates a point captured less than 30 minutes ago.
+**Signal ancien** means the last known point is more than 30 minutes old.
+**En attente du premier signal** means tracking is active but no point has arrived.
+If tracking has stopped or paused, the displayed position remains the last known one.
 
-- transport date and identifier;
-- departure and arrival locations;
-- client;
-- planned distance;
-- planned departure and duration;
-- latest unresolved delay;
-- calculated estimated arrival.
+## Check the arrival estimate
 
-## How ETA is calculated
-
-Affretio derives ETA from the planned trip date, departure time, duration, and
-latest unresolved delay. If the required planning fields are missing, no reliable
-ETA can be shown.
+Compare the ETA with the planned schedule and any reported delay. If the estimate
+is unavailable, review the planning details and the latest mission information.
+A received GPS point alone does not establish a confirmed delivery time.
 
 <Note>
-  The page explicitly uses Planning data, not vehicle GPS. Treat the ETA as an
-  operational estimate and communicate that limitation when sharing it.
+  A trace may be partial. Check the displayed timestamps before using the map to
+  describe a vehicle's current location.
 </Note>
 
-## Improve ETA quality
-
-- Enter a realistic departure time and duration.
-- Maintain route distance and addresses.
-- Record delays promptly and resolve them when no longer applicable.
-- Correct the Planning entry instead of compensating with informal notes.
-- Use customer tracking when a client needs a controlled external view.
-
 <Card title="Share client tracking" icon="link" href="/guides/operations/client-tracking">
-  Create a time-limited view of status, ETA, delay, and delivery outcome.
+  Share a controlled view of a selected transport.
 </Card>

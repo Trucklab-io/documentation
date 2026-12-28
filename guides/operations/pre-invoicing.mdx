@@ -1,67 +1,35 @@
 ---
-title: "Prepare pre-invoices"
-description: "Filter delivered work, resolve billing blockers, verify proof, and advance the invoice lifecycle."
+title: "Review billing readiness"
+description: "Check unbilled transports and identify what is needed before invoicing."
 icon: "file-invoice-dollar"
 ---
 
-Open **Operations → Pré-facturation** to review transport records before invoicing.
-The page separates records that are ready from records requiring more information.
+As a workspace owner or administrator, open
+**Facturation → Transports sans facture**. Review the transport price and
+readiness before preparing a billing document.
 
-## Filter the work queue
+## Review the queue
 
-1. Choose **30 jours**, **90 jours**, **Cette année**, or enter **Du** and **Au**.
-2. Choose one client or keep **Tous les clients**.
-3. Select **Appliquer**.
-4. Use **Tous**, **Prêts**, or **À compléter** for readiness.
+1. Filter by client, service date, or **État** as needed.
+2. Look for **Prêt à émettre**, **Brouillon possible**, or **Prix requis**.
+3. Select **Ouvrir le dossier** to inspect the transport and its prerequisites.
+4. Correct the source information if a blocker is listed, then refresh the queue.
 
-The summary shows the number and value of ready records and the number of blocked records.
-
-## Open a transport dossier
-
-Select the row action. The dossier includes:
-
-- route, client, date, and transport identifier;
-- effective price;
-- readiness result and blocker list;
-- invoice status progression;
-- delivery receipt details when available.
-
-## Resolve readiness blockers
-
-| Blocker | What to verify |
+| Prerequisite | What to verify |
 | --- | --- |
-| **Transport non livré** | Mark the trip delivered only after actual completion. |
-| **Prix absent** | Add a valid manual price or ensure an applicable tariff grid and distance. |
-| **Preuve de livraison manquante** | Obtain the required signed delivery receipt. |
-| **Incident non résolu** | Resolve the operational issue before billing. |
+| **Transport non livré** | Confirm delivery only when the transport is actually complete. |
+| **Prix manquant** | Check the manual price or applicable tariff and distance. |
+| **Incident bloquant non résolu** | Resolve the blocking incident after addressing the issue. |
+| **Planning non publié** | Check that the relevant planning version has been published. |
+| **CMR absente · non bloquant** | Review the missing consignment note separately. This notice does not block billing readiness. |
 
-See [Billing readiness](/concepts/billing-readiness) for the complete model.
+A transport marked **Brouillon possible** can be selected for a draft even when
+it is not yet ready to issue. Review the remaining prerequisites before emission.
 
-## Follow the invoice lifecycle
-
-| Status | UI label | Meaning |
-| --- | --- | --- |
-| Pending | **À préparer** | The dossier still needs preparation or approval. |
-| Approved | **Approuvé** | Internal checks are complete. |
-| Exported | **Exporté** | The record has been exported for the billing process. |
-| Invoiced | **Facturé** | The external invoice has been recorded. |
-
-Open a ready dossier and use the next available action. Affretio disables progression
-while the dossier is incomplete. Enter the invoice reference when advancing to **Facturé**;
-it is required to finish the cycle.
-
-## Verify proof of delivery
-
-A signed receipt can show the recipient's name, capacity, signature state, time,
-and any reservations. Treat this as operational evidence and personal information.
+See [Billing readiness](/concepts/billing-readiness) and
+[Prepare invoices](/guides/operations/invoicing).
 
 <Warning>
-  Do not advance a dossier merely to clear the queue. A delivered status, effective
-  price, proof, and incident state must represent the real operation.
+  Keep delivery, pricing and incident records accurate. Do not change their state
+  solely to make a transport appear ready.
 </Warning>
-
-## Export safely
-
-Apply the intended client and date filters, review the ready queue, and verify the
-output before sending it to an accounting system or another person. Export status
-does not itself prove that an external invoice was issued.

@@ -1,94 +1,47 @@
 ---
-title: "Create a planning"
-description: "Open a client planning, choose the day, create a draft, and add the first trip."
+title: "Plan your first day"
+description: "Choose a planning day and create trips in Affretio."
 icon: "calendar-plus"
 ---
 
-Planning organizes one client's trips for a selected day. Affretio stores edits in
-a numbered version so the team can distinguish draft work from approved operations.
+Use **Planning** to prepare trips for an operating day. You need access to the
+workspace and a client in the directory. Add drivers and vehicles if you want to
+assign them immediately.
 
-## Before you begin
+## Open the planning day
 
-- Create the client.
-- Add drivers and trucks you expect to assign.
-- Record known driver absences.
-- Confirm the active workspace and your role.
-
-## Understand the Planning layout
-
-| Area | Purpose |
-| --- | --- |
-| **Trajets** | Create, find, and work with trips. |
-| Date header | Select **Jour du planning**, move to the previous or next day, and read the active version. |
-| **Mes camions disponibles** | Review vehicles available for assignment. |
-| Filter bar | Search drivers or trips and filter by status. |
-| Schedule board | Review driver timelines and assigned work. |
-| **Actions** | Submit, approve, reject, restore, print, or export when available. |
-
-## Open the correct planning
-
-<Steps>
-  <Step title="Open Planning">
-    Select **Planning** in the sidebar.
-  </Step>
-  <Step title="Choose a client">
-    Choose the client organization. If the directory is empty, use **Ajouter un client**.
-  </Step>
-  <Step title="Choose the day">
-    Use **Jour du planning** or the arrow buttons to open the operating day.
-  </Step>
-  <Step title="Confirm the version">
-    Read the version badge. Make sure you are editing a Draft, not only reviewing
-    an Approved or Submitted snapshot.
-  </Step>
-</Steps>
+1. Select **Planning** in the sidebar.
+2. Select the company or companies you want to view using the company selector.
+3. Choose the **Planning day** or use **Previous day** and **Next day**.
+4. Use **View** to choose the resources and trips to display. Check the active
+   version and whether you are working in shared planning or a private draft.
 
 ## Create a trip
 
-<Steps>
-  <Step title="Start the trip">
-    Open **Trajets** and select **Créer un trajet**.
-  </Step>
-  <Step title="Confirm the day">
-    Enter the trip day. The creation flow treats this as a required, fixed identity
-    for the trip; create the trip on the correct date.
-  </Step>
-  <Step title="Assign resources or plan later">
-    Choose a driver and compatible truck, or use **Assigner plus tard**. An absent
-    driver cannot be assigned on a covered date.
-  </Step>
-  <Step title="Enter schedule information">
-    Add departure and arrival times. If you enter an arrival, you must also enter
-    a departure. Affretio represents overnight arrival with a day offset.
-  </Step>
-  <Step title="Enter the route">
-    Add complete departure and arrival addresses. Select a matching address suggestion
-    when one is available.
-  </Step>
-  <Step title="Add commercial and operating details">
-    Enter load, distance, manual price, and status when known. A new trip starts as **Planifié**.
-  </Step>
-  <Step title="Save the trip">
-    Save the form and verify that the trip appears in the current version.
-  </Step>
-</Steps>
+1. Open **To assign** in the day view and select **Create trip**. You can also
+   use **Import a PDF** to prepare a draft for review.
+2. In **Client & crew**, choose the client and the invoicing company. Choose a
+   driver, truck and trailer as needed, or select **Assign later**.
+3. In **Route**, enter the loading and delivery stops. Use **Add stop** for
+   additional stops and add an operation to each stop. Check addresses and
+   planned times in chronological order.
+4. In **Details & price**, review goods, distance and pricing. Enter an agreed
+   price when no applicable tariff is available. If a suggested price is shown,
+   you can use it or enter a manual price.
+5. Select **Create trip** and check the trip in the planning day.
 
-## Required and conditional fields
+## Check the trip
 
-| Field | Rule |
-| --- | --- |
-| Trip day | Required. |
-| Departure address | Required. |
-| Arrival address | Required. |
-| Departure time | Required when an arrival time is entered. |
-| Driver and truck | Optional when you choose **Assigner plus tard**. |
-| Distance and price | Optional for planning, but may block pre-invoicing later. |
+The first and last stop times determine departure and arrival. Check the date
+and day offsets for overnight trips. A trip needs at least one loading and one
+delivery operation. Resolve any missing addresses, crew mismatches or schedule
+warnings before publishing.
 
 <Warning>
-  Always verify the selected client, date, and version before adding work. A correct
-  route in the wrong client planning is still an operational error.
+  Check the company, client and day before creating a trip. A saved trip may
+  still need assignment, review or transmission to the driver.
 </Warning>
 
 <Card title="Manage trips on the board" icon="route" href="/guides/planning/manage-trips">
-  Assign, move, filter, update, print, and export daily work.
+  Assign resources, review trips and export the day.
 </Card>

@@ -1,76 +1,40 @@
 ---
 title: "Create recurring trips"
-description: "Build, filter, pause, resume, and maintain daily, weekly, or monthly trip templates."
+description: "Create and maintain recurring trip templates in Affretio."
 icon: "repeat"
 ---
 
-Recurring trips reduce repeated entry for stable routes. A template generates
-planning occurrences when you open a matching client and date.
+Use **Recurring trips** for routes that follow a regular schedule. Add the client
+first and confirm you have access to manage recurring trips.
 
-## Create a template
+## Create a recurring trip
 
-<Steps>
-  <Step title="Open Recurring trips">
-    Select **Recurring trips**, then **New recurring trip**.
-  </Step>
-  <Step title="Configure Basics">
-    Select the client and an optional default driver. Choose **Active** to generate
-    occurrences or **Paused** to save without generation.
-  </Step>
-  <Step title="Set the Schedule">
-    Choose **Daily**, **Weekly**, or **Monthly**. Select at least one allowed weekday
-    for daily or weekly work, or choose the monthly day. Add start and end dates.
-  </Step>
-  <Step title="Enter the Route">
-    Add the departure time, optional duration, required addresses, load, distance,
-    and optional manual price. Selecting a client can prefill its address as departure.
-  </Step>
-  <Step title="Review and create">
-    Review every section, select **I confirm the information is correct**, and select **Create trip**.
-  </Step>
-</Steps>
+1. Open **Recurring trips** and select **New recurring trip**.
+2. In **Basics**, select the client and transport company. Set a default driver
+   and required truck type if needed.
+3. In **Schedule**, choose **Weekly** or **Monthly**. Set the applicable
+   days, interval or day of month, and the start and end dates.
+4. In **Route**, enter the stops, operations and times. Add goods, distance and
+   manual price when known.
+5. In **Review**, check the details, select **I confirm the information is correct**
+   and select **Create trip**.
 
-## Choose the recurrence
+For a trip every day, choose a weekly interval of 1 and select all seven days.
+Check that the end date is on or after the start date.
 
-| Frequency | Configuration |
-| --- | --- |
-| **Daily** | One or more allowed weekdays; all seven means every day. |
-| **Weekly** | One or more operating weekdays. |
-| **Monthly** | A numbered day of the month. |
+## Maintain a recurring trip
 
-Use date boundaries for seasonal or contractual work. An end date prevents future
-generation after the operating period.
+1. Use **Search recurring trips** to find the client, route or driver.
+2. Filter by client, recurrence or trip days as needed.
+3. Open the row's actions and select **Edit recurring trip**, **Pause recurring trip**
+   or **Activate recurring trip**.
+4. Review changes and select **Save changes** when editing.
 
-## Generate the occurrence
-
-Open **Planning**, select the same client, and load a matching date. Affretio creates
-the occurrence when that planning is opened.
-
-<Note>
-  The template and each generated trip are separate records. Editing or pausing the
-  template does not rewrite trips that were already generated.
-</Note>
-
-## Find and maintain templates
-
-Search by client, driver, route, or recurrence. Filter by client and **Active** or
-**Paused** status. Use 15, 25, or 50 records per page.
-
-- Edit a template when the stable future pattern changes.
-- Pause a template to stop future generation without deleting it.
-- Resume it when the same pattern should operate again.
-- Use bulk status actions for a reviewed selection.
-- Delete only after checking already generated planning.
-
-## Avoid duplicates
-
-1. Search the route and client before creating another template.
-2. Use one template for one stable recurrence pattern.
-3. Pause or edit the existing template rather than cloning it casually.
-4. Open a matching planning date after the change.
-5. Search the resulting trips before creating anything manually.
+Changes apply to newly generated occurrences. Existing trips retain their own
+details. Review the relevant planning day after changing a template and check
+for duplicates before adding a trip manually.
 
 <Warning>
-  Bulk pause, resume, or delete affects every selected template. Confirm the filtered
-  list and selected count before applying it.
+  Bulk status changes and deletion affect every selected recurring trip. Check
+  the selection count and existing planning before continuing.
 </Warning>

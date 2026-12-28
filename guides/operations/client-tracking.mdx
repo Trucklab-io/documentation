@@ -1,61 +1,37 @@
 ---
 title: "Share client tracking"
-description: "Create time-limited tracking links, understand the public view, and revoke access."
+description: "Create and revoke a time-limited tracking link for a transport."
 icon: "link"
 ---
 
-**Operations → Suivi client** creates a public, time-limited view for one transport.
-The client can see relevant progress without an Affretio workspace account.
+As a workspace owner or administrator, open
+**Opérations → Missions à traiter → Liens de suivi client**. Use this view to
+share a selected transport with its intended client.
 
 ## Create a tracking link
 
-<Steps>
-  <Step title="Open Suivi client">
-    Select **Créer un accès**.
-  </Step>
-  <Step title="Choose the transport">
-    Select the intended transport by date, route, and client.
-  </Step>
-  <Step title="Set validity">
-    Choose 24 hours, 3 days, 7 days, or 30 days.
-  </Step>
-  <Step title="Create and copy">
-    Select **Créer le lien**. Copy the secret while the banner is visible.
-  </Step>
-  <Step title="Send securely">
-    Send the link only to the intended client contact and explain its expiry.
-  </Step>
-</Steps>
+1. Select **Créer un lien**.
+2. In **Choisir un trajet**, search by client, route, or trip dates and select the intended trip.
+3. Select **Continuer** to configure the link.
+4. Choose the **Durée de validité**, then select **Créer le lien**.
+5. Copy the link from the one-time message and send it securely to the intended client.
 
-## What the public page can show
+The client can view the trip status, estimated arrival and available delivery
+receipt information. The link does not grant access to the workspace.
 
-The tracking view can include the trip date, cities, execution status, estimated
-arrival, latest delay, delivery time, and delivery-receipt outcome.
-
-The share does not grant general workspace access.
-
-## Share states
+## Review or revoke access
 
 | State | Meaning |
 | --- | --- |
-| **Actif** | Link is usable. |
-| **Expire bientôt** | Less than approximately 24 hours remain. |
-| **Expiré** | Validity period ended. |
-| **Révoqué** | An administrator ended access early. |
+| **Actif** | The link is usable. |
+| **Expire bientôt** | The link is nearing expiry. |
+| **Expiré** | The validity period ended. |
+| **Révoqué** | Access was revoked. |
 
-## Revoke a link
-
-Find the share and select **Révoquer**. Confirm the action. Revocation is permanent
-for that URL; create another share if access is later required again.
+Find the link and select **Révoquer**, then confirm. The client immediately loses
+access to that tracking page. Create a new link if access is needed again.
 
 <Warning>
-  Treat every tracking URL as a secret. Do not place it in tickets, public chat,
-  documentation, or screenshots. Verify the selected client and transport before sending it.
+  Treat the link as a secret. Verify the client and trip before sharing, and keep
+  the link out of tickets and screenshots.
 </Warning>
-
-## If a client cannot open tracking
-
-- Confirm the URL was copied completely.
-- Check whether it is Expired or Revoked.
-- Confirm the client is using the newest link.
-- Create a replacement only after confirming continued access is appropriate.

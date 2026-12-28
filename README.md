@@ -1,4 +1,4 @@
-# Trucklab documentation
+# Affretio documentation
 
 Public product documentation for Trucklab's Affretio dispatch workspace, built
 with [Mintlify](https://mintlify.com).
@@ -34,10 +34,10 @@ Mintlify production deployment through the connected GitHub App.
 ## Documentation scope
 
 - Authentication, first-time setup, and workspace membership
-- Company settings, dashboard indicators, and tariff grids
+- Company settings, Home indicators, and tariff grids
 - Clients, drivers, driver absences, and trucks
 - Daily planning, recurring trips, review, publication, and history
-- Pre-invoicing, alerts, subcontracting, tracking shares, and route ETAs
+- Billing readiness, invoices, alerts, subcontracting, tracking shares, and route ETAs
 - Roles, permissions, troubleshooting, and terminology
 
 ## Screenshots

@@ -1,91 +1,52 @@
 ---
 title: "Planning workflow"
-description: "Understand how planning drafts become reviewed, active operational schedules."
+description: "Understand how Affretio planning changes are reviewed, published and sent."
 icon: "code-branch"
 ---
 
-Every client planning keeps version history. This separates daily editing from the
-schedule the operation has accepted and published.
+Affretio keeps planning versions so you can review changes and trace earlier
+decisions. A planning day can contain saved changes that drivers have not yet
+received.
 
-## Version lifecycle
+## Planning versions
 
-```text
-Draft ──submit──> Submitted ──approve──> Approved and active
-                         └────reject───> Rejected
+| Status | Meaning |
+| --- | --- |
+| **Draft** | Work is being prepared. A regular user can submit their private draft for review. |
+| **Submitted** | The version is ready for an authorized reviewer. |
+| **Approved** | The version has been published. |
+| **Rejected** | The reviewer declined the version. The history retains the decision. |
 
-Earlier approved version ──restore──> New version for review
-```
+## Review and publish
 
-## Draft
+Owners and Admins can use **Check and publish** to review changes for the selected
+company and day. Review additions, modifications, removals and blockers before
+publishing. If a draft is outdated, the restart option preserves a read-only
+copy and lets you work from the published schedule.
 
-A Draft is editable planning work. Creating, changing, assigning, moving, or deleting
-a trip happens in a draft version when the user does not have a direct-publish workflow.
+## Send driver instructions
 
-Use a draft to:
+Use **Send to drivers** to choose which saved changes to transmit. Drivers keep
+their previous instructions until the changes are sent. Review affected drivers
+and any withdrawal notices before confirming.
 
-- add and assign trips;
-- resolve driver or truck conflicts;
-- update route, time, load, price, and status;
-- verify the complete schedule before review.
+## History and restore
 
-Draft work is not the published schedule.
-
-## Submitted
-
-Submission marks a version ready for review. The trip snapshot is preserved so an
-Owner or Admin can evaluate exactly what was proposed.
-
-Reviewers should verify:
-
-- the correct client and period;
-- every assignment and unassigned trip;
-- driver availability;
-- truck status;
-- route addresses and timing;
-- any manual price or unusual trip status.
-
-## Approved
-
-Approval accepts the version and publishes its entries into the active planning.
-The approved version remains in Planning history for audit and restore operations.
-
-Owners and Admins can approve planning.
-
-Approved trips become available to the restricted Operations workflows, where the
-team can follow alerts, share tracking, subcontract work, and prepare billing.
-
-## Rejected
-
-Rejection records that a submitted snapshot was not accepted. Keep the rejected
-version for history, correct the operational data in a new draft, and submit again.
-
-## Restored
-
-Restore uses an earlier approved version as the starting point for another version.
-History remains intact. Review the restored content because resources, availability,
-and client requirements may have changed since the earlier approval.
-
-## Direct administrative changes
-
-Owners and Admins may have actions that update planning directly. Trucklab keeps
-version history aligned so the planning remains auditable.
-
-<Warning>
-  Always confirm the selected client, day, and version before using **Approuver**,
-  **Rejeter**, or **Restaurer**.
-</Warning>
+Use **Planning history** to inspect versions and compare changes. When
+**Restore this version** is available, check the restored work against current
+resources and operating requirements.
 
 <CardGroup cols={2}>
   <Card title="Create a planning" icon="calendar-plus" href="/guides/planning/create-a-plan">
-    Prepare the trips and assignments in a draft.
+    Prepare trips and assignments.
   </Card>
   <Card title="Review and publish" icon="check-double" href="/guides/planning/review-and-publish">
-    Apply the workflow in the product.
+    Review changes and publish planning.
   </Card>
   <Card title="Planning history" icon="clock-rotate-left" href="/guides/planning/history-and-restore">
-    Search, open, and restore version snapshots.
+    Search, open and restore versions.
   </Card>
   <Card title="Operations" icon="route" href="/guides/operations/overview">
-    Continue from approved planning into execution and billing.
+    Continue into execution and billing.
   </Card>
 </CardGroup>

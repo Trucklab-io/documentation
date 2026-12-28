@@ -1,10 +1,10 @@
 # AGENTS.md
 
-Guidance for contributors and coding agents working on the Trucklab documentation.
+Guidance for contributors and coding agents working on the Affretio documentation.
 
 ## About this project
 
-- This is the public Trucklab documentation site, published with Mintlify.
+- This is the public Affretio documentation site, published with Mintlify.
 - Pages are MDX files with YAML frontmatter.
 - Configuration and navigation live in `docs.json`.
 - The current documentation covers the Affretio dispatch workspace.
@@ -12,8 +12,8 @@ Guidance for contributors and coding agents working on the Trucklab documentatio
 
 ## Terminology
 
-- Use **Trucklab** for the company and documentation site.
-- Use **Affretio** for the dispatch workspace shown in the product UI.
+- Use **Trucklab** for the company.
+- Use **Affretio** for the documentation site and the dispatch workspace shown in the product UI.
 - Use **workspace** for the active customer environment. Use **account** only when
   matching an exact UI or error message.
 - Use **client** for a customer organization managed by a transport company.
