@@ -1,86 +1,29 @@
 ---
 title: "Manage trucks"
-description: "Create fleet records, assign drivers, maintain vehicle status, and use bulk actions safely."
+description: "Register a powered vehicle and update its driver or availability."
 icon: "truck"
 ---
 
-Truck records represent the fleet vehicles dispatchers assign to trips. Each
-record has an operating organization, registration, type, optional driver, status,
-purchase date, and odometer value.
-
-## Before you begin
-
-Ask an Owner to add the company under **Settings → Companies**. Affretio
-disables **New tractor** until the operating company exists.
+Truck records represent vehicles available for planning. An Owner must configure the operating company in **Settings → Companies** before you create a truck.
 
 ## Create a truck
 
-<Steps>
-  <Step title="Open Trucks">
-    Open **Tractors & rigid trucks** in your fleet.
-  </Step>
-  <Step title="Enter Basics">
-    Select **New tractor**, choose the operating company, enter the registration,
-    and choose or enter the truck type.
-  </Step>
-  <Step title="Set Assignment">
-    Choose an eligible driver or leave the truck unassigned. Set **Available**,
-    **On route**, or **Maintenance**.
-  </Step>
-  <Step title="Add Technical information">
-    Enter the purchase date and odometer value when known.
-  </Step>
-  <Step title="Review and confirm">
-    Check the registration and driver, then select **Create truck**.
-  </Step>
-</Steps>
+1. Open **Tractors & rigid trucks** and select **New tractor**.
+2. Choose the company, enter the registration, and select the truck type.
+3. Choose a driver or leave the truck unassigned. Enter the status and available technical details.
+4. Review the record and select **Create truck**.
 
-Affretio suggests common types such as Semi-trailer, Rigid truck, Tanker, Box truck,
-Flatbed, and Refrigerated. Use a consistent vocabulary across drivers, trucks, and tariff grids.
+## Maintain the fleet
 
-## Truck statuses
+Use **Search trucks** or filter by **Status** and **Truck type**. Select the edit action to update a record and choose **Save truck**.
 
-| Status | Meaning | Planning guidance |
-| --- | --- | --- |
-| **Available** | Ready for operational assignment. | Assign normally. |
-| **On route** | Currently operating. | Check timing before another assignment. |
-| **Maintenance** | Temporarily stopped. | Do not assign until it returns to service. |
+| Status | Meaning |
+| --- | --- |
+| **Available** | Ready for assignment. |
+| **On route** | Operating on a route. |
+| **Maintenance** | Temporarily stopped for maintenance. |
+| **Out of service** | Unavailable for operation. |
 
-## Search and filters
+Review current planning separately after changing a regular driver. Check the selected registrations before applying bulk status changes or deletion.
 
-Search the fleet by registration, truck type, driver, or organization. Filter by
-status and truck type. Choose 15, 25, or 50 records per page when maintaining a larger fleet.
-
-## Change a regular driver
-
-1. Find the truck and select edit.
-2. Open **Assignment**.
-3. Choose another eligible driver or leave it unassigned.
-4. Review and save the truck.
-5. Review current planning separately.
-
-Changing the truck record does not automatically rewrite historical assignments.
-
-## Perform bulk updates
-
-Select the intended rows and use the bulk toolbar to apply a status or delete the
-selected records. Confirm the selection count and clear filters if you need to see
-the complete fleet before acting.
-
-<Warning>
-  A bulk Maintenance or delete action can affect many planning choices. Review the
-  selected registrations and active planning before confirming it.
-</Warning>
-
-## Keep fleet data reliable
-
-- Normalize registration spelling and punctuation.
-- Update status as vehicles enter or leave maintenance.
-- Record odometer readings using one team-wide cadence.
-- Use truck types that match tariff-grid scopes.
-- Edit a correction instead of creating a duplicate.
-- Check active and historical planning before deletion.
-
-<Card title="Create planning" icon="calendar-plus" href="/guides/planning/create-a-plan">
-  Assign available drivers and trucks to client trips.
-</Card>
+[Plan your first day](/guides/planning/create-a-plan).

@@ -1,98 +1,31 @@
 ---
 title: "Manage drivers"
-description: "Create drivers, maintain availability, share mobile access, and perform safe bulk updates."
+description: "Maintain driver availability and send a one-time Affretio Driver invitation."
 icon: "id-card"
 ---
 
-Driver records make people available for truck and trip assignment. They hold
-identity, contact, preferred truck type, availability, and mobile-access controls.
+Driver records support truck and trip assignments.
 
 ## Create a driver
 
-<Steps>
-  <Step title="Open Drivers">
-    On **Home**, select **View drivers**.
-  </Step>
-  <Step title="Start a driver record">
-    Select **New driver**.
-  </Step>
-  <Step title="Enter Identity">
-    Choose the operating organization and enter the driver's first and last name.
-  </Step>
-  <Step title="Add Contact information">
-    Enter the phone number and address when available. Choose the preferred truck type.
-  </Step>
-  <Step title="Review and create">
-    Verify the identity, organization, and contact summary, then create the driver.
-  </Step>
-</Steps>
+1. Open **Drivers** and select **New driver**.
+2. Enter the operating company, identity and available contact information.
+3. Review the details and select **Create driver**.
 
-## Find and filter drivers
+## Manage absences
 
-Search by driver name, phone, truck type, assigned registration, or organization.
-Use directory filters to narrow availability and truck type. Clear filters before
-assuming a driver record is missing.
+Find the driver using **Search drivers** and select the action to manage absences. Enter the absence type and dates. Review existing periods before saving. Keep medical details out of notes.
 
-The availability badge can show:
+## Connect Affretio Driver
 
-- **Disponible** when no current absence covers today;
-- **Absent · Vacances** for vacation;
-- **Absent · Maladie** for sick leave;
-- **Absent · Autre absence** for another operational absence.
+In **Drivers**, open the row actions for the intended driver and select **Invite [name] to Affretio Driver**. The link is valid for one use until expiry.
 
-## Record an absence
+Enter the **Driver’s email address** and select **Send invitation by email**, then **Check delivery status**. Provider acceptance does not confirm the driver opened the email. You can use **Copy link** to share a valid link privately. Generate a new invitation if the link expired or was used.
 
-1. Find the driver and open the availability control.
-2. Choose **Vacances**, **Maladie**, or **Autre absence**.
-3. Enter the required **Du** and **Au** dates.
-4. Add an optional note containing only operationally necessary information.
-5. Save the absence.
+Use **Disconnect device** if the driver must lose mobile access.
 
-The panel shows the current status and future absences. You can edit or delete an
-incorrect period. Use **Marquer comme disponible** to end the current unavailability
-when the driver returns earlier than expected.
+## Maintain records
 
-<Warning>
-  Do not place medical details or other sensitive personal information in absence
-  notes. Dispatchers need the availability period, not a diagnosis.
-</Warning>
+Select the edit action to update a driver. Review assigned trucks, recurring trips, and planning before deleting a record. Check the selection count before applying bulk actions.
 
-## How absences affect planning
-
-Affretio prevents a conflicting driver assignment when the trip date overlaps a
-recorded absence. You can choose another driver or use **Assign later**.
-Correct the absence only when its dates are wrong.
-
-## Create driver mobile access
-
-Open the driver's mobile invitation. The link works once and expires at the
-time shown. Check the driver’s identity before sharing it.
-
-1. Enter **Driver’s email address** and select **Send invitation by email**.
-2. Select **Check delivery status**. A queued message is still waiting to be
-   sent. Acceptance by the email provider does not confirm the driver opened it.
-3. If delivery fails, use **Copy link** to share a still-valid link privately.
-   Generate a new invitation if the previous one expired or was used.
-
-Use **Disconnect device** if the driver loses access to the device.
-
-## Edit, delete, and bulk update
-
-Edit a record when contact or preferred truck information changes. The bulk toolbar
-can update selected drivers or delete several selected records, depending on your role.
-
-Before deletion, check:
-
-- assigned trucks;
-- current and historical planning;
-- recurring trip defaults;
-- mobile sessions and operational history.
-
-<Note>
-  Use an absence to hide a driver temporarily from assignments. Deletion is for a
-  record that should no longer remain in the workspace and is not protected by references.
-</Note>
-
-<Card title="Manage trucks" icon="truck" href="/guides/trucks">
-  Maintain regular driver assignments and vehicle availability.
-</Card>
+[Manage trucks](/guides/trucks).

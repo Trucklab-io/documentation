@@ -67,8 +67,15 @@ See [review and publication](/guides/planning/review-and-publish) or
 
 ## Drivers cannot see the latest instructions
 
-Check that the right version was published. Then use **Send to drivers** when
-available to review and send the instructions.
+In shared planning, open **Send to drivers** and look for the trip. Check the selected drivers, withdrawals and any warnings. For a private draft, check the review status first. See [driver dispatch](/guides/planning/manage-trips#send-instructions).
+
+## An automation did not run
+
+Check that the intended version is active and includes the trip’s company. Open **Executions** and compare the event with the trigger and conditions. [Simulate a matching event](/guides/workspace/automations) before changing the rule. A simulation leaves no real task.
+
+## An order appears twice
+
+Open the matching transport or document in [Inbox](/guides/orders/inbox). Compare the client, reference, date and stops before confirming a separate order.
 
 ## A recurring trip did not appear
 
@@ -92,9 +99,9 @@ can appear in post-planning operations.
 
 ## A transport is not ready to invoice
 
-Open **Facturation → Transports sans facture** and select **Ouvrir le dossier**.
+Open **Invoicing → Unbilled transports** and select **Open transport**.
 Check publication, delivery, price, and blocking incidents. A missing CMR marked
-**non bloquant** does not prevent invoicing. See [billing readiness](/concepts/billing-readiness).
+as non-blocking does not prevent invoicing. See [billing readiness](/concepts/billing-readiness).
 
 ## A tracking link does not work
 
@@ -107,7 +114,7 @@ Never paste the secret URL into a public issue.
 
 ## A route has no ETA
 
-Open **Opérations → Carte flotte**. Check the planned times, reported delays,
+Open **Operations → Fleet map**. Check the planned times, reported delays,
 and the timestamp of the last GPS position. See [fleet positions and ETAs](/guides/operations/routes-and-eta).
 
 ## Report a documentation problem

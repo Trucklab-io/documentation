@@ -9,75 +9,249 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "groups": [
+    "languages": [
       {
-        "group": "Getting started",
-        "icon": "rocket",
-        "pages": [
-          "index",
-          "getting-started/overview",
-          "getting-started/sign-in",
-          "getting-started/initial-setup",
-          "getting-started/invite-your-team"
+        "language": "en",
+        "navbar": {
+          "links": [
+            {
+              "label": "Affretio",
+              "href": "https://affretio.com"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Open Affretio",
+            "href": "https://app.affretio.com"
+          }
+        },
+        "groups": [
+          {
+            "group": "Getting started",
+            "icon": "rocket",
+            "pages": [
+              "index",
+              "getting-started/overview",
+              "getting-started/sign-in",
+              "getting-started/initial-setup",
+              "getting-started/invite-your-team"
+            ]
+          },
+          {
+            "group": "Workspace",
+            "icon": "sliders",
+            "pages": [
+              "guides/workspace/home-and-dashboard",
+              "guides/workspace/company-settings",
+              "guides/workspace/automations",
+              "guides/workspace/trucky",
+              "guides/workspace/tariff-grids",
+              "guides/resources/warehouses"
+            ]
+          },
+          {
+            "group": "Clients and fleet",
+            "icon": "truck",
+            "pages": [
+              "guides/clients",
+              "guides/resources/contacts",
+              "guides/drivers",
+              "guides/trucks",
+              "guides/resources/trailers",
+              "guides/resources/fleet-associations",
+              "guides/resources/compliance"
+            ]
+          },
+          {
+            "group": "Orders",
+            "icon": "inbox",
+            "pages": [
+              "guides/orders/orders",
+              "guides/orders/inbox"
+            ]
+          },
+          {
+            "group": "Planning",
+            "icon": "calendar-days",
+            "pages": [
+              "guides/planning/create-a-plan",
+              "guides/planning/manage-trips",
+              "guides/planning/recurring-trips",
+              "guides/planning/review-and-publish",
+              "guides/planning/history-and-restore",
+              "concepts/planning-workflow"
+            ]
+          },
+          {
+            "group": "Operations",
+            "icon": "route",
+            "pages": [
+              "guides/operations/overview",
+              "guides/operations/driver-chat",
+              "guides/operations/routes-and-eta",
+              "guides/operations/alerts",
+              "guides/operations/incidents",
+              "guides/operations/ecmr",
+              "guides/operations/carriers-and-charters",
+              "guides/operations/client-tracking"
+            ]
+          },
+          {
+            "group": "Invoicing",
+            "icon": "file-invoice",
+            "pages": [
+              "guides/operations/pre-invoicing",
+              "guides/operations/invoicing",
+              "concepts/billing-readiness"
+            ]
+          },
+          {
+            "group": "HR and prepay",
+            "icon": "users",
+            "pages": [
+              "guides/hr/availability-and-leave",
+              "guides/hr/prepay"
+            ]
+          },
+          {
+            "group": "Analysis",
+            "icon": "chart-line",
+            "pages": [
+              "guides/analysis/profitability",
+              "guides/analysis/emissions"
+            ]
+          },
+          {
+            "group": "Reference and help",
+            "icon": "life-ring",
+            "pages": [
+              "concepts/roles-and-permissions",
+              "glossary",
+              "troubleshooting/common-issues"
+            ]
+          }
         ]
       },
       {
-        "group": "Workspace and settings",
-        "icon": "sliders",
-        "pages": [
-          "guides/workspace/home-and-dashboard",
-          "guides/workspace/company-settings",
-          "guides/workspace/tariff-grids"
-        ]
-      },
-      {
-        "group": "Clients and resources",
-        "icon": "warehouse",
-        "pages": [
-          "guides/clients",
-          "guides/drivers",
-          "guides/trucks"
-        ]
-      },
-      {
-        "group": "Plan operations",
-        "icon": "calendar-days",
-        "pages": [
-          "guides/planning/create-a-plan",
-          "guides/planning/manage-trips",
-          "guides/planning/recurring-trips",
-          "guides/planning/review-and-publish",
-          "guides/planning/history-and-restore"
-        ]
-      },
-      {
-        "group": "Run operations",
-        "icon": "route",
-        "pages": [
-          "guides/operations/overview",
-          "guides/operations/pre-invoicing",
-          "guides/operations/invoicing",
-          "guides/operations/alerts",
-          "guides/operations/carriers-and-charters",
-          "guides/operations/client-tracking",
-          "guides/operations/routes-and-eta"
-        ]
-      },
-      {
-        "group": "Understand Affretio",
-        "icon": "book-open",
-        "pages": [
-          "concepts/roles-and-permissions",
-          "concepts/planning-workflow",
-          "concepts/billing-readiness",
-          "glossary"
-        ]
-      },
-      {
-        "group": "Help",
-        "icon": "life-ring",
-        "pages": [
-          "troubleshooting/common-issues"
+        "language": "fr",
+        "navbar": {
+          "links": [
+            {
+              "label": "Affretio",
+              "href": "https://affretio.com"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Ouvrir Affretio",
+            "href": "https://app.affretio.com"
+          }
+        },
+        "groups": [
+          {
+            "group": "Premiers pas",
+            "icon": "rocket",
+            "pages": [
+              "fr/index",
+              "fr/getting-started/overview",
+              "fr/getting-started/sign-in",
+              "fr/getting-started/initial-setup",
+              "fr/getting-started/invite-your-team"
+            ]
+          },
+          {
+            "group": "Espace de travail",
+            "icon": "sliders",
+            "pages": [
+              "fr/guides/workspace/home-and-dashboard",
+              "fr/guides/workspace/company-settings",
+              "fr/guides/workspace/automations",
+              "fr/guides/workspace/trucky",
+              "fr/guides/workspace/tariff-grids",
+              "fr/guides/resources/warehouses"
+            ]
+          },
+          {
+            "group": "Clients et parc",
+            "icon": "truck",
+            "pages": [
+              "fr/guides/clients",
+              "fr/guides/resources/contacts",
+              "fr/guides/drivers",
+              "fr/guides/trucks",
+              "fr/guides/resources/trailers",
+              "fr/guides/resources/fleet-associations",
+              "fr/guides/resources/compliance"
+            ]
+          },
+          {
+            "group": "Commandes",
+            "icon": "inbox",
+            "pages": [
+              "fr/guides/orders/orders",
+              "fr/guides/orders/inbox"
+            ]
+          },
+          {
+            "group": "Planning",
+            "icon": "calendar-days",
+            "pages": [
+              "fr/guides/planning/create-a-plan",
+              "fr/guides/planning/manage-trips",
+              "fr/guides/planning/recurring-trips",
+              "fr/guides/planning/review-and-publish",
+              "fr/guides/planning/history-and-restore",
+              "fr/concepts/planning-workflow"
+            ]
+          },
+          {
+            "group": "Opérations",
+            "icon": "route",
+            "pages": [
+              "fr/guides/operations/overview",
+              "fr/guides/operations/driver-chat",
+              "fr/guides/operations/routes-and-eta",
+              "fr/guides/operations/alerts",
+              "fr/guides/operations/incidents",
+              "fr/guides/operations/ecmr",
+              "fr/guides/operations/carriers-and-charters",
+              "fr/guides/operations/client-tracking"
+            ]
+          },
+          {
+            "group": "Facturation",
+            "icon": "file-invoice",
+            "pages": [
+              "fr/guides/operations/pre-invoicing",
+              "fr/guides/operations/invoicing",
+              "fr/concepts/billing-readiness"
+            ]
+          },
+          {
+            "group": "RH et prépaie",
+            "icon": "users",
+            "pages": [
+              "fr/guides/hr/availability-and-leave",
+              "fr/guides/hr/prepay"
+            ]
+          },
+          {
+            "group": "Analyses",
+            "icon": "chart-line",
+            "pages": [
+              "fr/guides/analysis/profitability",
+              "fr/guides/analysis/emissions"
+            ]
+          },
+          {
+            "group": "Références et aide",
+            "icon": "life-ring",
+            "pages": [
+              "fr/concepts/roles-and-permissions",
+              "fr/glossary",
+              "fr/troubleshooting/common-issues"
+            ]
+          }
         ]
       }
     ]
@@ -85,19 +259,6 @@
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Affretio",
-        "href": "https://affretio.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Open Affretio",
-      "href": "https://app.affretio.com"
-    }
   },
   "contextual": {
     "options": [

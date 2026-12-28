@@ -1,0 +1,58 @@
+---
+title: "Préparer une journée de planning"
+description: "Choisir une journée et créer des trajets dans Affretio."
+icon: "calendar-plus"
+---
+
+Utilisez **Planning** pour préparer les trajets d’une journée. Vous devez avoir
+accès à l’espace de travail et disposer d’un client dans l’annuaire. Ajoutez des
+chauffeurs et des véhicules pour les affecter dès la création.
+
+## Ouvrir la journée
+
+1. Sélectionnez **Planning** dans le menu latéral.
+2. Choisissez les sociétés à afficher avec le sélecteur de sociétés.
+3. Choisissez le **Jour du planning** ou utilisez **Jour précédent** et **Jour suivant**.
+4. Utilisez **Vue** pour choisir les ressources affichées. Vérifiez la version
+   active et le contexte du planning partagé ou du brouillon privé.
+   Le planning partagé permet d’enregistrer les changements et d’envoyer les
+   consignes. Depuis un brouillon privé, **Plus** peut proposer **Ouvrir le planning
+   partagé**. Le brouillon reste dans l’historique. Ses modifications ne sont pas copiées dans le planning partagé.
+
+<Frame caption="Vérifiez la date en haut du planning. Chaque ligne représente un chauffeur et relie les étapes du trajet.">
+  <img src="/images/planning/day-fr.png" alt="Vue Jour avec deux trajets de Paris à Lyon et le bouton Non affectés en haut à gauche." />
+</Frame>
+
+## Créer un trajet
+
+1. Ouvrez **Non affectés** et sélectionnez **Créer un trajet**.
+2. Dans **Client & équipage**, choisissez le client et la société de facturation.
+   Renseignez le chauffeur et les véhicules ou choisissez **Assigner plus tard**.
+3. Dans **Itinéraire**, renseignez les arrêts de chargement et de livraison.
+   Utilisez **Ajouter un arrêt** et ajoutez les opérations nécessaires.
+4. Dans **Détails & prix**, vérifiez les marchandises, la distance et le prix.
+   Saisissez le prix convenu si aucun tarif ne s’applique.
+5. Sélectionnez **Créer le trajet** et vérifiez sa présence dans la journée.
+
+## Importer un ordre de transport
+
+1. Dans **Non affectés**, sélectionnez **Importer un PDF**.
+2. Choisissez le fichier et sélectionnez **Analyser le PDF**.
+3. Ouvrez **Voir le PDF et l’extraction** pour comparer le brouillon au document.
+   Vérifiez la date, les adresses et les opérations.
+4. Enregistrez le brouillon ou terminez la création du trajet.
+
+## Vérifier le trajet
+
+Les horaires du premier et du dernier arrêt déterminent le départ et l’arrivée.
+Vérifiez les décalages de jour pour un trajet de nuit. Un trajet nécessite au
+moins un chargement et une livraison.
+
+<Warning>
+  Vérifiez la société, le client et la journée avant la création. Un trajet
+  enregistré peut encore nécessiter une affectation, une validation ou un envoi.
+</Warning>
+
+<Card title="Gérer les trajets" icon="route" href="/fr/guides/planning/manage-trips">
+  Affectez les ressources et vérifiez les trajets.
+</Card>

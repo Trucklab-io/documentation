@@ -1,108 +1,30 @@
 ---
 title: "Manage clients"
-description: "Create, find, edit, and safely maintain client organizations used by planning and operations."
+description: "Create a client and grant a contact access to the client portal."
 icon: "building"
 ---
 
-Clients are the organizations your transport company plans trips for. Client data
-also scopes recurring trips, tariff grids, planning history, tracking, and billing work.
+Clients are the organizations for which you plan transport.
 
 ## Create a client
 
-<Steps>
-  <Step title="Open Clients">
-    On **Home**, select **View clients**.
-  </Step>
-  <Step title="Start a new client">
-    Select **New client**.
-  </Step>
-  <Step title="Enter Basics">
-    Enter **Client name**. Use the operational name dispatchers expect to see in
-    planning selectors and exports.
-  </Step>
-  <Step title="Add the Location">
-    Enter at least three address characters to display suggestions. Select the
-    correct suggestion to populate the address, city, country, and postal code,
-    or enter these fields manually.
-  </Step>
-  <Step title="Review and create">
-    Check **Basics** and **Location**, then select **Create client**.
-  </Step>
-</Steps>
-
-Only the client name is required, but a complete location makes route creation
-and data review faster.
-
-## Invite a contact to the client portal
-
-Owners and Admins can grant a client contact access from the client record.
-
-1. Open the client and locate **Client portal**.
-2. Select a contact and verify the email address. If the contact is missing,
-   check that it belongs to this client and has an email address.
-3. Select **Send invitation**. A queued invitation may take time to arrive.
-4. To send a fresh invitation, select the existing access and choose **Resend invitation**.
-
-When a contact leaves the client organization, revoke their portal access and
-confirm the recipient in the prompt. For a single transport, see
-[client tracking](/guides/operations/client-tracking).
-
-## Find a client
-
-Use **Search clients** to match the client name, country, city, postal code, and
-related recurring-trip or tariff counts. Choose 15, 25, or 50 records per page.
-Select **Clear filters** when a known client does not appear.
-
-## Read the directory
-
-Each client row helps you review:
-
-- the organization name;
-- location information;
-- associated recurring trips;
-- associated tariff grids;
-- edit actions.
-
-These counts are useful before changing or deleting a record.
+1. Open **Clients & carriers → Clients** and select **New client**.
+2. Enter the client name and available details. Select an address suggestion or enter the location manually.
+3. Review the information and select **Create client**.
 
 ## Edit a client
 
-1. Find the client.
-2. Select the row's edit action.
-3. Update **Basics** or **Location**.
-4. Review the complete record.
-5. Select **Save client**.
+Use **Search clients** to find the record. Select its edit action, update the details, and select **Save client**. Use **Clear filters** if a known client is missing.
 
-Changing the client name updates how the same record appears across the workspace.
-Its existing planning and operational associations remain connected.
+Review associated recurring trips and tariff grids before deleting a client. Edit an existing record to correct its name or address.
 
-## Before deleting or replacing a client
+## Invite a client contact
 
-Check the client's:
+Owners and Admins can manage portal access from the client details.
 
-- current and historical planning versions;
-- recurring trip templates;
-- tariff grids;
-- tracking shares, charters, and pre-invoicing work.
+1. Open **Clients & carriers → Clients** and select the client to inspect its details.
+2. In **Client portal**, select a **Contact with an email address**. The contact must be linked to the client.
+3. Select **Send invitation**. Check the access list and notification for the result.
+4. Use **Resend invitation** to request a fresh link, or **Revoke access** and confirm to remove access. Use **Copy** when a one-time link is displayed.
 
-<Warning>
-  Do not delete and recreate a client to correct its name or address. Edit the
-  existing record so planning and operational history remain connected.
-</Warning>
-
-## Data-quality checklist
-
-- Use one client record per legal or operational entity.
-- Avoid abbreviations that different dispatchers may interpret differently.
-- Confirm the suggested address before accepting it.
-- Search before creating a record to prevent duplicates.
-- Keep tariff grids scoped to the correct client after mergers or name changes.
-
-<CardGroup cols={2}>
-  <Card title="Create planning" icon="calendar-plus" href="/guides/planning/create-a-plan">
-    Build and assign trips for the client.
-  </Card>
-  <Card title="Recurring trips" icon="repeat" href="/guides/planning/recurring-trips">
-    Automate stable, repeated routes.
-  </Card>
-</CardGroup>
+[Plan your first day](/guides/planning/create-a-plan).

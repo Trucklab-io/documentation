@@ -1,0 +1,48 @@
+---
+title: "Cycle du planning"
+description: "Comprendre la validation, la publication et l’envoi des trajets."
+icon: "code-branch"
+---
+
+Affretio conserve les versions du planning pour suivre les décisions. Des
+modifications enregistrées peuvent encore attendre leur envoi aux chauffeurs.
+
+## Versions du planning
+
+| Statut | Signification |
+| --- | --- |
+| **Brouillon** | Travail en préparation. Un utilisateur peut soumettre son brouillon privé. |
+| **Soumis** | La version attend une validation. |
+| **Approuvé** | La version a été publiée. |
+| **Rejeté** | La décision reste visible dans l’historique. |
+
+## Vérifier et publier
+
+Dans le planning partagé, enregistrez les changements puis utilisez **Envoyer aux
+chauffeurs**. Un brouillon privé suit un circuit distinct de validation.
+Les propriétaires et administrateurs utilisent **Vérifier et publier** pour
+examiner les modifications et les blocages de chaque société et journée.
+
+## Envoyer les consignes
+
+Avec **Envoyer aux chauffeurs**, choisissez les changements à transmettre.
+La sélection d’un trajet inclut tous les chauffeurs concernés. Les chauffeurs
+conservent leurs consignes précédentes jusqu’à l’envoi. Vérifiez les avertissements
+sur l’accès du client aux documents et au suivi GPS.
+
+## Historique et restauration
+
+Consultez **Historique du planning** pour examiner les versions. Avant de
+restaurer une version, vérifiez les disponibilités et les besoins actuels.
+
+<CardGroup cols={2}>
+  <Card title="Préparer une journée" icon="calendar-plus" href="/fr/guides/planning/create-a-plan">
+    Créez les trajets et préparez les affectations.
+  </Card>
+  <Card title="Vérifier et publier" icon="check-double" href="/fr/guides/planning/review-and-publish">
+    Examinez les modifications.
+  </Card>
+  <Card title="Historique du planning" icon="clock-rotate-left" href="/fr/guides/planning/history-and-restore">
+    Consultez et restaurez les versions.
+  </Card>
+</CardGroup>
